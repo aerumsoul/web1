@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My First Webpage</title> 
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin:20px; max-width:1000px; line-height:1.5; }
+    header h1 { margin:0 0 6px 0; }
+    .profile { width:150px; height:auto; border-radius:8px; display:block; margin:10px 0; }
+    .two-col { display:flex; gap:20px; align-items:flex-start; margin:20px 0; }
+    .menu { width:220px; }
+    .main-content { flex:1; }
+    table.schedule { border-collapse:collapse; width:100%; margin-top:10px; }
+    table.schedule th, table.schedule td { border:1px solid #ccc; padding:8px; text-align:left; }
+    .btn { padding:8px 14px; border-radius:6px; border:1px solid #888; cursor:pointer; }
+    form label { display:block; margin:8px 0; }
+    footer { margin-top:30px; font-size:0.9em; color:#555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Uatkanova Aruzhan</h1> 
+    <h2>IT 2408</h2>
+    <h3>About Me</h3>
+    <p>Im a 2 year Student @ Astana IT University <33 </p>
+  </header>
+
+  <section>
+    <h3>My hobbies</h3>
+    <ol>
+      <li>Programming</li>
+      <li>Gaming</li>
+      <li>Swimming</li>
+    </ol>
+
+    <h3>Fav websites</h3>
+    <ul>
+      <li><a href="https://music.apple.com/ru/new" target="_blank" rel="noopener">Apple Music</a></li>
+      <li><a href="https://soundcloud.com/discover" target="_blank" rel="noopener">Soundcloud</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>Photo</h3>
+    <img src="img/photo.jpg" alt="Pic" class="profile">
+
+    <p>Github:</p>
+    <a href="https://github.com" target="_blank" rel="noopener">GitHub</a> |
+    <a href="https://netlify.com" target="_blank" rel="noopener">Netlify</a>
+  </section>
+
+  <section>
+    <h3>Button</h3>
+    <button id="clickMe" class="btn">Click Me</button>
+  </section>
+
+  <section>
+    <h3>Schedule</h3>
+    <table class="schedule" aria-label="Weekly schedule">
+      <thead>
+        <tr><th>Subject</th><th>Day</th><th>Time</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Web Technologies</td><td>Monday</td><td>13:00 - 13:55</td></tr>
+        <tr><td>Computer Organisations and Archtecture</td><td>Monday</td><td>14:05 - 14:55</td></tr>
+        <tr><td>Computer Organisations and Archtecture</td><td>Monday</td><td>16:05 - 16:55</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h3>Two column layout</h3>
+    <table style="width:100%; border-collapse:collapse;">
+      <tr>
+        <td style="width:200px; vertical-align:top; border:1px solid #ddd; padding:8px;">
+          <strong>Menu</strong>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contacts">Contacts</a></li>
+          </ul>
+        </td>
+        <td style="vertical-align:top; border:1px solid #ddd; padding:8px;">
+          <strong>Content</strong>
+          <p>@@@@</p>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h3>Mood 2day</h3>
+    <p>😊 😎 💪</p>
+  </section>
+
+  <section>
+    <h3>Form (Name, Email, Favorite Color)</h3>
+    <form id="myForm" action="#" method="post" onsubmit="alert('Form sent!'); return false;">
+      <label>Name: <input type="text" name="name" placeholder="Your name" required></label>
+      <label>Email: <input type="email" name="email" placeholder="240342@astanait.edu.kz" required></label>
+      <label>Fav color: <input type="color" name="favcolor" value="#ff0000"></label>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>xdxdxdxd</p>
+  </footer>
+
+  <script>
+    document.getElementById('clickMe').addEventListener('click', function(){
+      alert('Button clicked');
+    });
+  </script>
+</body>
+</html>
